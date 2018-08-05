@@ -1,7 +1,7 @@
 Welcome to the myPython wiki!
 This project shows my progress towards learning python. The series of programs may serve as a good start for the beginners like me. 
 
-Algorithms covered so far (see Folder - dataStructuresinPython):
+Algorithms covered so far (see Folder - [dataStructuresinPython](dataStructuresinPython)):
 1. Binary Search
 2. Quicksort
 3. Mergesort
