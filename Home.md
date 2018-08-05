@@ -7,4 +7,6 @@ Algorithms covered so far (see Folder - dataStructuresinPython):
 3. Mergesort
 4. Fibonacci number
 5. Memoization in Python
+6. Insertion sort
+7. Finding a minimum number in an array
 
