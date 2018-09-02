@@ -48,7 +48,7 @@ An empty Counter can be constructed with no arguments and populated via the upda
 ***
 **Accessing counts**
 
-Once a Counter is populated, its values can be retrieved using the dictionary API.
+1. Once a Counter is populated, its values can be retrieved using the dictionary API.
 
 `import collections`
 
@@ -57,3 +57,25 @@ Once a Counter is populated, its values can be retrieved using the dictionary AP
 `for letter in 'abcde':`
 
    ` print '%s : %d' % (letter, c[letter])`
+
+2. elements()
+
+The elements() method returns an iterator that produces all of the items known to the Counter.
+
+Example: `import collections`
+
+`c = collections.Counter('extremely')`
+
+`c['z'] = 0`
+
+`print(c)`
+
+`print(list(c.elements()))`
+
+output -- 
+
+`$ python collections_counter_elements.py`
+
+`Counter({'e': 3, 'm': 1, 'l': 1, 'r': 1, 't': 1, 'y': 1, 'x': 1, 'z': 0})`
+
+`['e', 'e', 'e', 'm', 'l', 'r', 't', 'y', 'x']`
