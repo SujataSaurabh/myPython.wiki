@@ -79,3 +79,34 @@ output --
 `Counter({'e': 3, 'm': 1, 'l': 1, 'r': 1, 't': 1, 'y': 1, 'x': 1, 'z': 0})`
 
 `['e', 'e', 'e', 'm', 'l', 'r', 't', 'y', 'x']`
+
+3. Use most_common() to produce a sequence of the n most frequently encountered input values and their respective counts.
+
+Example: 
+`import collections`
+
+`c = collections.Counter()`
+
+`with open('/usr/share/dict/words', 'rt') as f:`
+
+    `for line in f:`
+
+        `c.update(line.rstrip().lower())`
+
+`print 'Most common:'`
+
+`for letter, count in c.most_common(3):`
+
+    `print '%s: %7d' % (letter, count)`
+
+This example counts the letters appearing in all of the words in the system dictionary to produce a frequency distribution, then prints the three most common letters. Leaving out the argument to most_common() produces a list of all the items, in order of frequency.
+
+`$ python collections_counter_most_common.py`
+
+`Most common:`
+
+`e:  235331` 
+
+`i:  201032`
+
+`a:  199554`
