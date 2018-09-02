@@ -110,3 +110,5 @@ This example counts the letters appearing in all of the words in the system dict
 `i:  201032`
 
 `a:  199554`
+
+Must read: [All the necessary tools of python](https://pymotw.com/3/)
