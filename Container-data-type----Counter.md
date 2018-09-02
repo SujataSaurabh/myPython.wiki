@@ -35,3 +35,25 @@ An empty Counter can be constructed with no arguments and populated via the upda
 2. `c.update({'a':1, 'd':5})`
 
 `print 'Dict    :', c`
+
+***
+`$ python collections_counter_update.py`
+
+`Initial : Counter()`
+
+`Sequence: Counter({'a': 3, 'b': 2, 'c': 1, 'd': 1})`
+
+`Dict    : Counter({'d': 6, 'a': 4, 'b': 2, 'c': 1})`
+
+***
+**Accessing counts**
+
+Once a Counter is populated, its values can be retrieved using the dictionary API.
+
+`import collections`
+
+`c = collections.Counter('abcdaab')`
+
+`for letter in 'abcde':`
+
+   ` print '%s : %d' % (letter, c[letter])`
